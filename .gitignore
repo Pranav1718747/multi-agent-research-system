@@ -10,8 +10,6 @@ env/
 .pytest_cache/
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Node / Frontend
@@ -27,7 +25,7 @@ yarn-error.log*
 
 # OS / IDE
 .DS_Store
-.vscode/
 .idea/
 *.swp
 *.swo
+config.bat

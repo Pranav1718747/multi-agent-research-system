@@ -12,6 +12,7 @@ app = FastAPI(title="Multi-Agent Research System")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "https://multi-agent-research-system-two.vercel.app",
         "https://multi-agent-research-system-henna.vercel.app",
         "http://localhost:5173",
         "http://127.0.0.1:5173",
